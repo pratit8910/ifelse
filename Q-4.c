@@ -1,18 +1,15 @@
 #include<stdio.h>
 int main()
 {
-  int a,b;
-  printf("ENTER NUMBER:");
-  scanf("%d",&a);
+    int n;
+    printf("ENTER N:");
+    scanf("%d",&n);
 
-  if(a % 7==0)
-  {
-      printf("IT IS DIVISIBLE BY 7");
-  }
-  else
-  {
-      printf("IT IS NOT DIVISIBLE BY 7");
-  }
+    for(int i=1;i<=n;i++)
+    {
+        printf("%d\n",i);
+    }
+
 
 
 }

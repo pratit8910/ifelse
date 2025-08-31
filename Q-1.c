@@ -1,17 +1,12 @@
 #include<stdio.h>
 int main()
 {
-int a,b;
-printf("ENTER A:");
-scanf("%d",&a);
 
-printf("ENTER B:");
-scanf("%d",&b);
+    for(int i=1;i<=10;i++)
+    {
+        printf("%d\n",i);
+    }
 
-if(a>b)
-{
-    printf("%d IS GREATER THAN %d",a,b);
-}
-else
-    printf("%d  IS GREATER THAN %d",b,a);
+
+
 }
